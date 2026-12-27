@@ -1,12 +1,5 @@
 # phosphor
 
-<!-- product-intro-video -->
-<a href="https://github.com/awdemos/phosphor/releases/download/intro-video/awdemos-phosphor-intro.mp4?v=3"><img src="https://github.com/awdemos/phosphor/releases/download/intro-video/awdemos-phosphor-preview.gif?v=3" alt="phosphor intro video preview (click for full video with sound)" width="100%"></a>
-
-<p align="center"><a href="https://github.com/awdemos/phosphor/releases/download/intro-video/awdemos-phosphor-intro.mp4?v=3">Watch or download the intro video with sound (MP4)</a> | <a href="https://github.com/awdemos/phosphor/releases/download/intro-video/awdemos-phosphor-poster.jpg?v=3">Poster image</a></p>
-<!-- /product-intro-video -->
-
-
 A terminal screensaver written in Rust on top of ratatui, a Rust terminal UI library. It draws animated 24-bit truecolor scenes, rotates between them based on what you like and skip, and can optionally ask a local large language model (LLM) for generative scene themes.
 
 The crate is `phosphor-screensaver`, version 0.2.0, MIT licensed.
